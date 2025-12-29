@@ -218,5 +218,5 @@ Supabase is already hosted automatically.
 Author
 
 SkillSphere – Learning Platform**
-Built with ❤️ by Abhishek
+Built with ❤️ by Narasimha
 
